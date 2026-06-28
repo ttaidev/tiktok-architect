@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "express": "^5.2.1",
+    "google-auth-library": "^10.6.1",
+    "google-spreadsheet": "^5.2.0",
+    "socket.io": "^4.8.3",
+    "tiktok-live-connector": "^2.1.1-beta1"
+  },
+  "name": "livetiktokarchitect",
+  "version": "1.0.0",
+  "description": "TikTok Live dashboard - theo dõi chat, quà tặng, follow theo thời gian thực",
+  "main": "tiktoklive.js",
+  "scripts": {
+    "start": "node tiktoklive.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
