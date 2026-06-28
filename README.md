@@ -1,4 +1,5 @@
 # 🎯 TikTok Live Architect
+![Uploading image.png…]()
 
 > A TikTok livestream income management tool — track live chat, gifts, followers, and viewer statistics in real time through a modern web dashboard.
 
